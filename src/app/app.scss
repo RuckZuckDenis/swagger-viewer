@@ -1,0 +1,20 @@
+.app-toolbar {
+  background-color: var(--mat-sys-surface-container);
+  border-bottom: 1px solid var(--mat-sys-outline-variant);
+}
+
+.app-title {
+  margin: 0;
+  font: var(--mat-sys-title-large);
+}
+
+.app-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.placeholder-text {
+  color: var(--mat-sys-on-surface-variant);
+  margin: 0;
+}
